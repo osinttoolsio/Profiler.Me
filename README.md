@@ -10,7 +10,7 @@
 
 ## 🔍 What is Profiler?
 
-Profiler is a powerful OSINT (Open-Source Intelligence) platform built by [OSINT Ambition](https://osintambition.com), the creators of:
+Profiler is a powerful OSINT (Open-Source Intelligence) platform built by [OSINTverse](https://osintverse.com), the creators of:
 
 - 📰 **OSINT Updates** – The best free OSINT newsletter  
 - 🌐 **OSINTCon** – A free & upcoming virtual OSINT conference  
@@ -135,4 +135,4 @@ We’re launching weekly product updates and community insights starting **this 
 
 ---
 
-Built with ❤️ by the [OSINT Ambition](https://osintambition.com) Team
+Built with ❤️ by the [OSINTverse](https://osintverse.com) Team
